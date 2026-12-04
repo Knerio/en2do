@@ -16,8 +16,8 @@ repositories {
 }
 
 dependencies {
-    api("org.mongodb:mongodb-driver-sync:5.3.0")
-    testImplementation("org.mongodb:mongodb-driver-sync:5.3.0")
+    api("org.mongodb:mongodb-driver-sync:5.16.0")
+    testImplementation("org.mongodb:mongodb-driver-sync:5.16.0")
 
     compileOnly("org.projectlombok:lombok:1.18.36")
     annotationProcessor("org.projectlombok:lombok:1.18.36")
